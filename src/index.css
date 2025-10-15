@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+bg-blue-0 {
+    background-color: #0074D9;
+}
+text-blue-0 {
+    color: #0074D9;
+}
+
+bg-hover-blue-0:hover {
+    background-color: #005fa3;
+}
+text-hover-blue-0:hover {
+    background-color: #005fa3;
+}
